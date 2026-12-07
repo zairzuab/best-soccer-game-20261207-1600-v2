@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "test": "Chrome keeper saves Prism",
+      "pass": true,
+      "saves": [
+        0,
+        1
+      ]
+    },
+    {
+      "test": "Chrome goal crossing updates score",
+      "pass": true
+    },
+    {
+      "test": "Chrome collision separation and wall reflection",
+      "pass": true,
+      "separation": 25,
+      "bounce": 234.4491976680824
+    },
+    {
+      "test": "Chrome tackle transfers possession",
+      "pass": true
+    }
+  ],
+  "audio": {
+    "state": "running",
+    "sampleRate": 44100
+  },
+  "errors": []
+}
