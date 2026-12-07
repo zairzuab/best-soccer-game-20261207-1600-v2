@@ -1,0 +1,219 @@
+[
+  {
+    "kind": "hero",
+    "elapsed": 7.000000000000138,
+    "time": 115.10833333332944,
+    "score": [
+      0,
+      0
+    ],
+    "charge": 100,
+    "combo": 1,
+    "ball": {
+      "x": 782.145517320273,
+      "y": 541.6413976193408,
+      "vx": 0,
+      "vy": 0,
+      "z": 1.8974175646266978,
+      "vz": 0.5955882352953527,
+      "owner": 2,
+      "last": 2,
+      "lock": 0,
+      "prism": 0,
+      "passFrom": null
+    },
+    "stats": {
+      "shots": [
+        1,
+        0
+      ],
+      "passes": [
+        4,
+        0
+      ],
+      "saves": [
+        0,
+        1
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "possession": [
+        3.333333333333324,
+        0.175
+      ],
+      "prism": 0,
+      "maxCombo": 3
+    },
+    "url": "http://localhost:8097/",
+    "viewport": [
+      1280,
+      800
+    ],
+    "frames": 3353
+  },
+  {
+    "kind": "action",
+    "elapsed": 7.616666666666835,
+    "time": 114.49166666666228,
+    "score": [
+      0,
+      0
+    ],
+    "charge": 0,
+    "combo": 1,
+    "ball": {
+      "x": 940.7099556806452,
+      "y": 463.0611955601934,
+      "vx": 944.8397378962572,
+      "vy": -233.90163786072537,
+      "z": 14.737500000000004,
+      "vz": 89,
+      "owner": null,
+      "last": 2,
+      "lock": 0,
+      "prism": 1.3000000000000003,
+      "passFrom": null
+    },
+    "stats": {
+      "shots": [
+        2,
+        0
+      ],
+      "passes": [
+        4,
+        0
+      ],
+      "saves": [
+        0,
+        1
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "possession": [
+        3.849999999999989,
+        0.175
+      ],
+      "prism": 1,
+      "maxCombo": 3
+    },
+    "url": "http://localhost:8097/",
+    "viewport": [
+      1280,
+      800
+    ],
+    "frames": 3388
+  },
+  {
+    "kind": "goal",
+    "elapsed": 84.25833333334646,
+    "time": 38.35833333329023,
+    "score": [
+      1,
+      0
+    ],
+    "charge": 0,
+    "combo": 0,
+    "ball": {
+      "x": 1137.6955805574053,
+      "y": 397.7386493564358,
+      "vx": 0,
+      "vy": 0,
+      "z": 21.179687499999996,
+      "vz": 57.5,
+      "owner": null,
+      "last": 3,
+      "lock": 0,
+      "prism": 1.208333333333334,
+      "passFrom": null
+    },
+    "stats": {
+      "shots": [
+        11,
+        6
+      ],
+      "passes": [
+        28,
+        19
+      ],
+      "saves": [
+        6,
+        10
+      ],
+      "tackles": [
+        1,
+        4
+      ],
+      "possession": [
+        33.31666666666542,
+        11.474999999999989
+      ],
+      "prism": 7,
+      "maxCombo": 4
+    },
+    "url": "http://localhost:8097/",
+    "viewport": [
+      1280,
+      800
+    ],
+    "frames": 7672
+  },
+  {
+    "kind": "end",
+    "elapsed": 133.1416666667099,
+    "time": 0,
+    "score": [
+      2,
+      0
+    ],
+    "charge": 81.3800000000004,
+    "combo": 0,
+    "ball": {
+      "x": 778.9522744667114,
+      "y": 471.85683361523184,
+      "vx": -312.6805017983645,
+      "vy": -323.3327868918038,
+      "z": 0.0012408073152608225,
+      "vz": -0.15441248867480517,
+      "owner": null,
+      "last": 2,
+      "lock": 0,
+      "prism": 0,
+      "passFrom": 2
+    },
+    "stats": {
+      "shots": [
+        18,
+        6
+      ],
+      "passes": [
+        45,
+        31
+      ],
+      "saves": [
+        6,
+        16
+      ],
+      "tackles": [
+        4,
+        5
+      ],
+      "possession": [
+        51.74166666666437,
+        16.0166666666664
+      ],
+      "prism": 11,
+      "maxCombo": 4
+    },
+    "url": "http://localhost:8097/",
+    "viewport": [
+      1280,
+      800
+    ],
+    "frames": 10332,
+    "presentation": "Final ribbon layout hot-reloaded; original completed match state unchanged"
+  }
+]
