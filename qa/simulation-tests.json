@@ -1,0 +1,129 @@
+[
+  {
+    "name": "five per team including two keepers",
+    "status": "PASS",
+    "evidence": "10 athletes; GK per side"
+  },
+  {
+    "name": "movement, acceleration, sprint stamina and recovery",
+    "status": "PASS",
+    "evidence": {
+      "distance": 140.9995953693226,
+      "stamina": 1
+    }
+  },
+  {
+    "name": "pass travels and reception adds charge and combo",
+    "status": "PASS",
+    "evidence": {
+      "charge": 22,
+      "combo": 1,
+      "passes": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "name": "shot rises and loses speed",
+    "status": "PASS",
+    "evidence": {
+      "height": 10.697916666666668,
+      "speed": 612.9961697221487
+    }
+  },
+  {
+    "name": "Prism charge gate, expenditure and keeper can save",
+    "status": "PASS",
+    "evidence": {
+      "saves": [
+        0,
+        1
+      ],
+      "prismShots": 1,
+      "score": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "tackle wins ball and charge",
+    "status": "PASS",
+    "evidence": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "switch chooses different teammate",
+    "status": "PASS",
+    "evidence": {
+      "old": 4,
+      "next": 3
+    }
+  },
+  {
+    "name": "player overlap resolved and wall reflects ball",
+    "status": "PASS",
+    "evidence": {
+      "separation": 25,
+      "reflectedY": 234.4491976680824
+    }
+  },
+  {
+    "name": "goal changes score and resets kickoff to conceding team",
+    "status": "PASS",
+    "evidence": {
+      "score": [
+        1,
+        0
+      ],
+      "phase": "kickoff",
+      "kickoffTeam": 1
+    }
+  },
+  {
+    "name": "pause freezes clock and final whistle ends match",
+    "status": "PASS",
+    "evidence": {
+      "phase": "end",
+      "time": 0
+    }
+  },
+  {
+    "name": "full-length opponent AI match completes, passes and scores",
+    "status": "PASS",
+    "evidence": {
+      "steps": 17710,
+      "score": [
+        0,
+        5
+      ],
+      "stats": {
+        "shots": [
+          0,
+          35
+        ],
+        "passes": [
+          15,
+          14
+        ],
+        "saves": [
+          27,
+          0
+        ],
+        "tackles": [
+          6,
+          23
+        ],
+        "possession": [
+          42.858333333331544,
+          42.35833333333157
+        ],
+        "prism": 0,
+        "maxCombo": 4
+      }
+    }
+  }
+]
