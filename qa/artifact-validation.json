@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "identicalFiles": 15,
+  "totalOutputEntries": 18,
+  "gameEntries": 11,
+  "gameBytes": 39345,
+  "dossierBytes": 976108,
+  "dossierTextBytes": 40101,
+  "vendorUnchanged": true,
+  "licenseUnchanged": true,
+  "badgesExact": true,
+  "hashes": [
+    {
+      "path": "dossier.json",
+      "bytes": 976108,
+      "sha256": "651384d24c7ef952fc633a4b54b6cb8ee832b04d5a606a6644e7c83f13a25e70"
+    },
+    {
+      "path": "game/index.html",
+      "bytes": 842,
+      "sha256": "296924fb82fbfc795e72632565e54c1cccd9413ef8252e8021abd2551bae22ae"
+    },
+    {
+      "path": "game/src/config.js",
+      "bytes": 1998,
+      "sha256": "a771a2533a961f4980013d954b02cce71254c793f7382525df5f1e8be738f5a4"
+    },
+    {
+      "path": "game/src/keyboard-loop.js",
+      "bytes": 2514,
+      "sha256": "ca38e8e2c595682646c21136162cfabfe87ce77a56e08ae860932a440eed2dec"
+    },
+    {
+      "path": "game/src/match-interface.js",
+      "bytes": 5243,
+      "sha256": "9e8c6245e640f9e0605ec5fad11e66375cc842f7af5b1422b0848aaa09593aa7"
+    },
+    {
+      "path": "game/src/match-physics.js",
+      "bytes": 6889,
+      "sha256": "96e7d616cfae808c57bf5795959f800c41353b915d95750533db19286a90f3fe"
+    },
+    {
+      "path": "game/src/players-effects.js",
+      "bytes": 4286,
+      "sha256": "4830f436b22bdbf91c54f7b61d5ea0eba7895fec19d12f43ae2dc6fb5d50f2b7"
+    },
+    {
+      "path": "game/src/prism-audio.js",
+      "bytes": 1476,
+      "sha256": "9efaa018cc2186ab1468053eff237eff52feec7bb8ac3aa0ba3c0b87d5620e6f"
+    },
+    {
+      "path": "game/src/stadium-art.js",
+      "bytes": 8573,
+      "sha256": "87243c0669943609cf18c8e380e085252df0ef8c5c8320a70f43c688ba0e91a0"
+    },
+    {
+      "path": "game/src/team-ai.js",
+      "bytes": 2343,
+      "sha256": "dc992039db86369dcec50a6e444335fa81a66b18368c476c5a63ab41b9fb5460"
+    },
+    {
+      "path": "game/style.css",
+      "bytes": 5181,
+      "sha256": "b3608a67f4976234a716d48decb931a2407e414ffe11e3b044bacec295551536"
+    },
+    {
+      "path": "screenshots/01-hero.jpg",
+      "bytes": 184508,
+      "sha256": "38b922afd83c26ae40bd64c1eedc195df93a5107094dcf451ada91fd1d278f9e"
+    },
+    {
+      "path": "screenshots/02-prism-shot.jpg",
+      "bytes": 182354,
+      "sha256": "3e54bc931ab8e5c3393caa161e9619248d5fa8dba08ecddb2724679195ff49e5"
+    },
+    {
+      "path": "screenshots/03-goal.jpg",
+      "bytes": 180298,
+      "sha256": "5b5f1a14c773579c48bf0933445d41df60d2d935443c96e82adb8467322e1e69"
+    },
+    {
+      "path": "screenshots/04-match-end.jpg",
+      "bytes": 153945,
+      "sha256": "4ef646c7a93c942dfa103b1fb9b08f27a356e6ca23c22affaf17a1f8bec2959a"
+    }
+  ]
+}
