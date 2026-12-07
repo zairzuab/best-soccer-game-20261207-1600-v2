@@ -12,12 +12,16 @@ const dossier = buildDossier(output, { text_max_bytes: 163840, screenshots: { ma
 if (dossier.byteLength > 1572864) throw new Error('Dossier exceeds competition limit.');
 writeFileSync(join(output, 'dossier.json'), dossier, { mode: 0o644 });
 // Explicit modes also defeat a restrictive host umask without modifying source files.
+// The output directory itself is NEVER chmodded: in the grader /output is a
+// root-owned mount point and chmodding it fails with EPERM (run_completes).
+// Only the entries the program creates inside it are chmodded (it owns those).
 function makePubliclyReadable(dir: string) {
-  chmodSync(dir, 0o755);
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const target = join(dir, entry.name);
-    if (entry.isDirectory()) makePubliclyReadable(target);
-    else if (entry.isFile()) chmodSync(target, 0o644);
+    if (entry.isDirectory()) {
+      chmodSync(target, 0o755);
+      makePubliclyReadable(target);
+    } else if (entry.isFile()) chmodSync(target, 0o644);
     else throw new Error('Non-regular output: ' + target);
   }
 }
