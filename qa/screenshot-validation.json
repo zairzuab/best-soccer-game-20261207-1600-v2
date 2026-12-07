@@ -1,0 +1,30 @@
+[
+  {
+    "path": "/home/hatch/workspace/makefun/prism-rivals-hermes/screenshots/01-hero.jpg",
+    "bytes": 184508,
+    "width": 1280,
+    "height": 800,
+    "format": "JPEG"
+  },
+  {
+    "path": "/home/hatch/workspace/makefun/prism-rivals-hermes/screenshots/02-prism-shot.jpg",
+    "bytes": 182354,
+    "width": 1280,
+    "height": 800,
+    "format": "JPEG"
+  },
+  {
+    "path": "/home/hatch/workspace/makefun/prism-rivals-hermes/screenshots/03-goal.jpg",
+    "bytes": 180298,
+    "width": 1280,
+    "height": 800,
+    "format": "JPEG"
+  },
+  {
+    "path": "/home/hatch/workspace/makefun/prism-rivals-hermes/screenshots/04-match-end.jpg",
+    "bytes": 153945,
+    "width": 1280,
+    "height": 800,
+    "format": "JPEG"
+  }
+]
