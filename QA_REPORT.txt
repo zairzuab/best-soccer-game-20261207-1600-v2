@@ -1,0 +1,157 @@
+PRISM RIVALS: STREET CUP — BUILD AND QA REPORT
+
+Directory: /home/hatch/workspace/makefun/prism-rivals-hermes
+Status: built, playable, locally verified, HELD. No publication or submission approval assumed.
+
+Architecture
+  Original Canvas 2D game, eight classic local JS scripts and one stylesheet.
+  config.js: club identities, pitch dimensions, match construction and kickoff layout.
+  match-physics.js: responsive movement, stamina, possession, travelled passes,
+    shooting, tackles, switching, player collisions, ball substeps, goalkeeper
+    saves, goals, match clock, celebrations and final whistle.
+  team-ai.js: coordinated pressure, supporting passing lanes, defensive shape,
+    attacking movement, shot selection and goalkeeper prediction.
+  prism-audio.js: local oscillator-based effects and goal fanfare.
+  stadium-art.js: vector hardcourt, roofs, animated spectators, flags, lights,
+    netted goals, LED advertising, crests and broadcast HUD.
+  players-effects.js: original numbered athlete silhouettes, running animations,
+    ball height, trails, sparks, confetti and screen feedback.
+  match-interface.js: menu, two-team setup, control guide, pause, goal and results.
+  keyboard-loop.js: fixed 120 Hz simulation, input and viewport scaling.
+  main.ts: Node stdlib-only hand-in, unchanged vendor buildDossier, output modes.
+  serve.ts: optional local static server. Not required for file:// play.
+
+Controls
+  WASD / Arrow keys move; Shift sprint; Space shoot; J pass; K tackle;
+  Q switch; Escape pause/resume; L PRISM SHOT at 100% charge.
+  Enter advances menu/setup or rematches. UI buttons support keyboard focus.
+  Passing, possession, successful tackles and chained passes build charge.
+  Prism shots consume 100% charge and are powerful but saveable.
+  Matches last 120 seconds of active play, plus kickoff/goal intervals.
+
+QA item 1 — PASS, functional tests in actual desktop Chrome
+  Headless desktop Chrome 156 was used through the real browser tool.
+  Real CDP keyboard input verified movement, sprint stamina consumption,
+  J passing and automatic receiver selection, Q switching, K tackle animation,
+  Space travelling/elevated shot, and Escape pause/resume with a frozen clock.
+  Direct file:// testing also verified ArrowLeft and Pulse United selection.
+  Restart and the actual end-screen rematch button reset score to 0–0 and time
+  to 120 with kickoff. Chrome physics fixtures additionally confirmed an actual
+  successful tackle, 25-unit collision separation, wall reflection, a Prism
+  keeper save and goal-line score update. These isolated fixtures are labeled
+  separately from the natural capture match and did not generate screenshots.
+  Full natural match, steered only through normal keyboard actions by the QA bot:
+    Final: Volt City 2–0 Pulse United. Clock: 00:00, phase end.
+    Shots 18–6; completed passes 45–31; keeper saves 6–16; tackles 4–5.
+    Human Prism shots: 11; best combo: 4. Both AI sides moved and acted.
+  Eleven Node simulation tests also pass, including a complete opponent-scoring
+  match with 35 opponent shots, 14 opponent passes and 5 opponent goals.
+  Evidence: qa/browser-controls.json, qa/chrome-physics.json,
+    qa/offline-test.json, qa/simulation-tests.json, qa/capture-provenance.json.
+
+QA item 2 — PASS for measured behavior; visual inspection handed to parent
+  Captured error/rejection arrays were empty. No external HTTP resources on
+  served play. In file:// play there were zero HTTP requests; all scripts and
+  stylesheet loaded locally. AudioContext was running at 44,100 Hz.
+  At 1440x900, arena bounds were exactly x=0,y=0,w=1440,h=900 with no scrolling.
+  Setup and pause panels also measured entirely inside 1440x900.
+  I cannot visually inspect images, certify aesthetic quality, or listen to
+  the sound. Parent should inspect the four captures for final art/readability.
+
+QA item 3 — PASS for genuine capture provenance and technical image gates
+  Four unedited JPEGs captured with Chrome Page.captureScreenshot, quality 87.
+  Each decodes and verifies as a whole JPEG, exactly 1280x800, under 262144 bytes.
+  The external QA keyboard bot played normal rules: it did not set charge,
+  score, clock, ball or player positions. It stopped only the animation scheduler
+  after an event rendered, enabling a precise capture. No staging query exists.
+  End presentation was hot-reloaded while retaining the original completed match
+  state, to move results outside the pitch. This is recorded in provenance.
+
+  screenshots/01-hero.jpg       184508 bytes, 1280x800
+    Full match at 01:56, 0–0, ten athletes, charged meter and active combination.
+  screenshots/02-prism-shot.jpg 182354 bytes, 1280x800
+    Actual Prism shot in flight at about 945 units/second horizontal speed.
+  screenshots/03-goal.jpg       180298 bytes, 1280x800
+    Actual Prism goal by ZED, score 1–0, confetti and goal overlay.
+  screenshots/04-match-end.jpg  153945 bytes, 1280x800
+    Actual 2–0 full-time result, winner, statistics, rematch; pitch unobscured.
+
+QA item 4 — PASS
+  Two fresh output directories, out-a and out-b, generated separately.
+  All 15 regular output files match byte for byte; identical entry sets.
+  18 total output entries; game has 11 entries, 39345 bytes.
+  Dossier: 976108 bytes; text: 40101 bytes. Exact independent buildDossier match.
+  Dossier SHA256: 651384d24c7ef952fc633a4b54b6cb8ee832b04d5a606a6644e7c83f13a25e70
+  No symlinks; files 0644 and directories 0755, even under restrictive umask.
+  Unchanged vendor and starter MIT license confirmed byte for byte.
+  Badge lines confirmed exactly against live requirements, placeholders retained.
+  Evidence: qa/artifact-validation.json, tests/artifacts.ts.
+
+QA item 5 — expected transcript-only failure
+  Run from the unmodified kit directory:
+    NODE_USE_ENV_PROXY=1 node cli/makefun.mjs check --kit . --repo /home/hatch/workspace/makefun/prism-rivals-hermes
+  Complete command output: qa/makefun-check.txt.
+  Every check row:
+    skip           prerequisites
+    pass           competition_open
+    pass           snapshot
+    pass           license_osi
+    pass           entrypoint
+    skip           strategy_note
+    pass           dossier_size
+    skip           committed_secret
+    FAIL           transcripts_present (expected; parent bundles later)
+    skip           transcripts_recorded
+    skip           thinking_wellformed
+    skip           thinking_in_window
+    skip           thinking_committed
+    skip           thinking_reproduces
+    skip           thinking_on_task
+    skip           thinking_turns
+    skip           thinking_priced
+    skip           thinking_revised
+    skip           thinking_fresh
+    skip           transcripts_run_record
+    skip           thinking_own_work
+    at submission  repo_public
+    at submission  repo_owner
+    at submission  repo_created_after_open
+    at submission  commit_in_repo
+    at submission  duplicate_snapshot
+  Totals: 5 passed, 1 expected failure, 15 skipped, 5 checked at submission.
+  No sealed grade is available in this kit. This preflight is not the sealed
+  output scorer and no competitive rank/score is claimed.
+
+QA item 6 — PASS
+  Work committed locally. Build commit: 8f101a5.
+  Follow-up QA documentation/evidence is a separate commit.
+
+Compliance
+  PASS: original offline 5v5 game; pitch, two goals, two teams, ball, score, clock.
+  PASS: menu, team setup, kickoff, play, celebration, pause, final and rematch.
+  PASS: exact requested controls plus distinct L Prism activation.
+  PASS: numbered original vector athletes; animated original stadium and effects.
+  PASS: short completed matches; AI attacks, passes, tackles and goalkeeper saves.
+  PASS: static local assets only, direct file:// works, no runtime network.
+  PASS: root main.ts, unchanged vendor, starter MIT, output-only writes.
+  PASS: four genuine screenshots under all image caps.
+  PASS: game tree, index, paths, text, dossier, output modes and determinism caps.
+  PASS: .gitignore excludes out/ and out-*/; generated output not committed.
+  PENDING: parent bundles genuine harness transcripts, parent chain and run record.
+  DEFERRED: remote repository/ownership/creation checks; no remote exists.
+  INTENTIONAL: badge owner/repository tokens remain for parent as requested.
+
+Remaining limitations
+  No known functional blocker after testing. Arcade rules use rebound boards,
+  no offsides/fouls or extra time; level matches end in a draw. One human team,
+  fixed difficulty, no multiplayer/touch mode. Visual and audible quality need
+  parent inspection. Browser tests used headless desktop Chrome, not a human
+  spectator session. Node runtime was v24.22.1 (meets >=22.18); not separately
+  executed on 22.x. Local Node emits a harmless module-type warning; no dependency
+  installation is needed. Transcript eligibility remains unverified until parent
+  bundling. No source-bundle freshness anchor was created; any later publication
+  path must be decided by the parent, not assumed by this held local build.
+
+Nothing was published, pushed, signed or submitted. No submit/final command was
+run. No public GitHub repository was created. The kit and excluded entry
+folders were not modified. Floodlight Five remains held and unmodified.
