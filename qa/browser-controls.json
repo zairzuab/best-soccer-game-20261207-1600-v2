@@ -1,0 +1,93 @@
+[
+  {
+    "test": "move + sprint",
+    "startX": 614.5248042862693,
+    "walkX": 669.7436691236608,
+    "after": {
+      "x": 755.3420872634396,
+      "stamina": 0.9209999999999998
+    }
+  },
+  {
+    "test": "pass J",
+    "result": {
+      "ball": {
+        "x": 781.926873730493,
+        "y": 317.2022659749605,
+        "vx": 0,
+        "vy": 0,
+        "z": 2.9313612589955778,
+        "vz": -0.154411764706327,
+        "owner": 3,
+        "last": 3,
+        "lock": 0,
+        "prism": 0,
+        "passFrom": null
+      },
+      "passes": [
+        1,
+        0
+      ],
+      "combo": 1
+    }
+  },
+  {
+    "test": "switch Q",
+    "old": 3,
+    "next": 1
+  },
+  {
+    "test": "tackle K",
+    "animation": 0.24666666666666662
+  },
+  {
+    "test": "pause ESC",
+    "phase": "paused",
+    "timerFrozen": true,
+    "guide": "TIMEOUT / THE NIGHT CAN WAIT\nTAKE A BREATHER.\nWASD / \u2191\u2193\u2190\u2192\nMove\nSHIFT\nSprint / stamina\nSPACE\nShoot / directional aim\nJ\nPass to teammate\nK\nTackle / steal\nQ\nSwitch player\nL\nPRISM SHOT at 100%\nESC\nPause / resume\n\nPass chains build COMBO. Sprint uses stamina; release Shift to recover. L fires PRISM SHOT when charge is full. Your team attacks right.\n\nRESUME \u2197\nRESTART\nMENU\nKickoff. VOLT CITY. Attack right."
+  },
+  {
+    "test": "resume ESC",
+    "phase": "play"
+  },
+  {
+    "test": "shoot Space",
+    "result": {
+      "shots": [
+        1,
+        0
+      ],
+      "ball": {
+        "x": 684.0728462531614,
+        "y": 450,
+        "vx": 697.3343329743935,
+        "vy": 0,
+        "z": 9.558333333333334,
+        "vz": 71,
+        "owner": null,
+        "last": 4,
+        "lock": 0,
+        "prism": 0,
+        "passFrom": null
+      }
+    }
+  },
+  {
+    "test": "1440x900 layout",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900,
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 900
+    }
+  },
+  {
+    "test": "console and external resources",
+    "errors": [],
+    "externalRequests": []
+  }
+]
