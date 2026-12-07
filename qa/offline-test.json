@@ -1,0 +1,33 @@
+{
+  "title": "\ud83d\udc34 PRISM RIVALS: STREET CUP",
+  "resources": [],
+  "setupBounds": {
+    "x": 399.375,
+    "y": 122.0735092163086,
+    "w": 641.25,
+    "h": 661.5
+  },
+  "selectedTeam": 1,
+  "phase": "play",
+  "frames": 805,
+  "arrowMove": {
+    "x": 632.5674859279784,
+    "vx": -148.21126430077587
+  },
+  "pauseBounds": {
+    "x": 399.375,
+    "y": 186.44459533691406,
+    "w": 641.25,
+    "h": 531
+  },
+  "restart": {
+    "phase": "kickoff",
+    "score": [
+      0,
+      0
+    ],
+    "remaining": 120
+  },
+  "errors": [],
+  "httpRequests": 0
+}
